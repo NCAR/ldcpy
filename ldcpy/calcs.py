@@ -719,7 +719,7 @@ class Datasetcalcs:
     @property
     def sum_squared(self) -> xr.DataArray:
         if not self._is_memoized('_sum_squared'):
-            self._sum_squared = np.square(self._sum_squared)
+            self._sum_squared = np.square(self.sum)
             self._sum_squared.attrs = self._ds.attrs
             if hasattr(self._ds, 'units'):
                 self._sum_squared.attrs['units'] = f'{self._ds.units}$^2$'

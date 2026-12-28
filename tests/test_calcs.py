@@ -217,6 +217,9 @@ class TestErrorcalcs(TestCase):
     def test_sum(self):
         self.assertTrue(test_overall_calcs.get_calc('sum') == -100)
 
+    def test_sum_squared(self):
+        self.assertTrue(test_overall_calcs.get_calc('sum_squared') == 10000)
+
     def test_variance(self):
         self.assertTrue(test_overall_calcs.get_calc('variance') == 3333.25)
 
